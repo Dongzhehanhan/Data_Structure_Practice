@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\lenovo\\source\\repos\\DataStructure\\Practice\\Linklist01\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{275C308C-694D-4905-A933-8E1E16EC0B1E}|Linklist01\\Linklist01.vcxproj|C:\\Users\\lenovo\\source\\repos\\DataStructure\\Practice\\Linklist01\\Linklist01\\Linklist01.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{275C308C-694D-4905-A933-8E1E16EC0B1E}|Linklist01\\Linklist01.vcxproj|solutionrelative:Linklist01\\Linklist01.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 302,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Linklist01.cpp",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\DataStructure\\Practice\\Linklist01\\Linklist01\\Linklist01.cpp",
+              "RelativeDocumentMoniker": "Linklist01\\Linklist01.cpp",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\DataStructure\\Practice\\Linklist01\\Linklist01\\Linklist01.cpp",
+              "RelativeToolTip": "Linklist01\\Linklist01.cpp",
+              "ViewState": "AgIAADwAAAAAAAAAAAAuwF0AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-31T13:08:21.163Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

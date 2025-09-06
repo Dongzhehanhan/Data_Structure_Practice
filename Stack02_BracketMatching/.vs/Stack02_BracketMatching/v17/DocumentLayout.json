@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\lenovo\\source\\repos\\DataStructure\\Data_Structure_Practice\\Stack02_BracketMatching\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2F1FDF8B-09E5-42CF-A8BA-0377A94FFDCA}|Stack02_BracketMatching\\Stack02_BracketMatching.vcxproj|C:\\Users\\lenovo\\source\\repos\\DataStructure\\Data_Structure_Practice\\Stack02_BracketMatching\\Stack02_BracketMatching\\Stack02_BracketMatching.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{2F1FDF8B-09E5-42CF-A8BA-0377A94FFDCA}|Stack02_BracketMatching\\Stack02_BracketMatching.vcxproj|solutionrelative:Stack02_BracketMatching\\Stack02_BracketMatching.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 302,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Stack02_BracketMatching.cpp",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\DataStructure\\Data_Structure_Practice\\Stack02_BracketMatching\\Stack02_BracketMatching\\Stack02_BracketMatching.cpp",
+              "RelativeDocumentMoniker": "Stack02_BracketMatching\\Stack02_BracketMatching.cpp",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\DataStructure\\Data_Structure_Practice\\Stack02_BracketMatching\\Stack02_BracketMatching\\Stack02_BracketMatching.cpp",
+              "RelativeToolTip": "Stack02_BracketMatching\\Stack02_BracketMatching.cpp",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAkwEsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-09-05T14:48:55.092Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

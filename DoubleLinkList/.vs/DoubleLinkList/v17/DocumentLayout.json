@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\lenovo\\source\\repos\\DataStructure\\Practice\\DoubleLinkList\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{94B0D4EF-6CDD-48D3-BDE2-CB357BDE2C65}|DoubleLinkList\\DoubleLinkList.vcxproj|C:\\Users\\lenovo\\source\\repos\\DataStructure\\Practice\\DoubleLinkList\\DoubleLinkList\\DoubleLinkList.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{94B0D4EF-6CDD-48D3-BDE2-CB357BDE2C65}|DoubleLinkList\\DoubleLinkList.vcxproj|solutionrelative:DoubleLinkList\\DoubleLinkList.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 302,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DoubleLinkList.cpp",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\DataStructure\\Practice\\DoubleLinkList\\DoubleLinkList\\DoubleLinkList.cpp",
+              "RelativeDocumentMoniker": "DoubleLinkList\\DoubleLinkList.cpp",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\DataStructure\\Practice\\DoubleLinkList\\DoubleLinkList\\DoubleLinkList.cpp",
+              "RelativeToolTip": "DoubleLinkList\\DoubleLinkList.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-09-01T15:27:25.656Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
